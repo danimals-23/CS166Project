@@ -1,0 +1,46 @@
+{
+  "created_utc": "2026-12-07T18:55:22Z",
+  "massbank_root": "C:\\Users\\pauli\\Downloads\\.massbank_cache\\MassBank-data-dev",
+  "settings": {
+    "massbank_dir": null,
+    "cache_dir": ".massbank_cache",
+    "output_dir": "massbank_output",
+    "max_precursors": 500,
+    "max_spectra_per_precursor": 3,
+    "ppm": 10.0,
+    "min_relative_intensity": 0.01,
+    "min_fragment_heavy_atoms": 2,
+    "max_fragments_per_precursor": 2000,
+    "fingerprint_bits": 1024,
+    "fingerprint_radius": 2,
+    "seed": 166,
+    "split": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "keep_ambiguous_training": false,
+    "csv_only": false,
+    "force_download": false,
+    "log_level": "INFO"
+  },
+  "counts": {
+    "spectra": 1212,
+    "precursors": 500,
+    "candidates": 64920,
+    "training_rows": 64468,
+    "provisional_positives": 1391,
+    "ambiguous_candidates": 452,
+    "split_spectra": {
+      "train": 837,
+      "test": 192,
+      "validation": 183
+    },
+    "split_precursors": {
+      "train": 350,
+      "validation": 75,
+      "test": 75
+    }
+  },
+  "label_warning": "Positive labels are provisional mass matches, not confirmed fragment structures."
+}
