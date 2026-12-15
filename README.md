@@ -49,7 +49,7 @@ Three stages plus a shared library. Featurization is separated from training bec
 the slow part and its output is reused by every arm.
  
 ```
-fragpipe/
+fragmentation_pipeline/
   data.py              loading + invariant checks (split leakage, label sanity)
   cleavage.py          recovers which bond broke, from precursor + fragment SMILES
   representations.py   the named representation registry
@@ -61,7 +61,7 @@ make_synthetic_data.py smoke-test fixture (no download needed)
 legacy/                Phase 3 scripts, kept for comparison
 ```
  
-Adding a representation means one entry in `fragpipe/representations.py`; the training
+Adding a representation means one entry in `fragmentation_pipeline/representations.py`; the training
 script discovers it from the cache manifest.
  
 ## Setup
