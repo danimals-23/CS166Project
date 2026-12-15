@@ -1,8 +1,6 @@
 # Predicting Bond Cleavage in Tandem Mass Spectrometry from Molecular Fingerprints
  
 CS 166 (Computational Systems Biology) course project.
- 
-**Status: work in progress.** Preliminary results only. 
 
 ## What this is
  
