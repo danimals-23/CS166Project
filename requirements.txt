@@ -1,0 +1,21 @@
+# Core pipeline. Install with:  pip install -r requirements.txt
+#
+# rdkit  : fingerprints, descriptors, substructure matching for cleavage recovery.
+#          The pip wheel ("rdkit", not the older "rdkit-pypi") covers Linux, macOS
+#          and Windows; conda-forge also works if you prefer conda.
+rdkit>=2023.03.1
+
+# scikit-learn 1.2+ is required: HistGradientBoostingClassifier only gained
+# class_weight in 1.2, and the --model hgb path uses it.
+scikit-learn>=1.2
+numpy>=1.23
+scipy>=1.9
+pandas>=1.5
+joblib>=1.2
+
+# matplotlib 3.5+ is required for ax.set_xticks(ticks, labels) used in the figures.
+matplotlib>=3.5
+
+# Optional but recommended: Parquet I/O. Without it the pipeline falls back to CSV,
+# which is slower and loses dtypes.
+pyarrow>=10.0
