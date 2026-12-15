@@ -1,0 +1,21 @@
+{
+  "selected_model": "full",
+  "selection_criterion": "highest validation PR-AUC",
+  "reference_arm": "baseline_morgan1024",
+  "estimator": "logreg",
+  "n_arms": 18,
+  "bootstrap_resamples": 1000,
+  "rows": {
+    "train": 46025,
+    "validation": 9000,
+    "test": 9443
+  },
+  "positives": {
+    "train": 1035,
+    "validation": 168,
+    "test": 188
+  },
+  "test_spectra_with_positive": 97,
+  "test_spectra_total": 189,
+  "scientific_warning": "The target is a provisional peak-mass match, not a confirmed fragment structure. Performance measures reproduction of these weak labels."
+}
