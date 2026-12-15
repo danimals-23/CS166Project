@@ -1,0 +1,31 @@
+# Generated dataset tables — regenerate with build_massbank_dataset.py
+massbank_output/*
+!massbank_output/run_summary.json
+
+# Cached feature matrices — regenerate with featurize.py (~70 s)
+features/*
+!features/manifest.json
+
+# Per-candidate predictions: 18 arms x 9,443 rows, large and regenerable
+results/test_predictions.csv
+results/test_predictions.parquet
+
+# Smoke-test output
+synthetic_output/
+synthetic_features/
+synthetic_results/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
